@@ -1,7 +1,7 @@
 # My Progress Tracker 🚀
 
-![Streak](https://img.shields.io/badge/streak-190%20days-orange)
-![Days](https://img.shields.io/badge/active%20days-252-blue)
+![Streak](https://img.shields.io/badge/streak-191%20days-orange)
+![Days](https://img.shields.io/badge/active%20days-253-blue)
 
 This repository tracks my daily coding activity automatically.
 
